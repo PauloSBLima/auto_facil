@@ -1,0 +1,6 @@
+Nome da Empresa/Nome do Fornecedor: AutoParts/Manoel | Data: 2026-11-26 | Horario: 17:00
+Nome da Empresa/Nome do Fornecedor: AutoRepair/Christian | Data: 2026-11-24 | Horario: 09:00
+Nome da Empresa/Nome do Fornecedor: Rei das Peças/Samuca | Data: 2026-11-27 | Horario: 13:00
+Nome da Empresa/Nome do Fornecedor: Automec/Mathias | Data: 2026-11-26 | Horario: 15:00
+Nome da Empresa/Nome do Fornecedor: Automec/Geremias | Data: 2026-11-30 | Horario: 12:00
+Nome da Empresa/Nome do Fornecedor: AutoMec/Batista | Data: 2026-12-01 | Horario: 13:00

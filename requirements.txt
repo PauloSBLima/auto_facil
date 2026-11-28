@@ -1,0 +1,6 @@
+# Dependências do Projeto AUTO FÁCIL (V 1.2)
+# Atendimento Inteligente com LLM Local (Ollama) e Interface CustomTkinter
+
+customtkinter>=5.2.0
+ollama>=0.3.0
+holidays>=0.40
