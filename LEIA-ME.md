@@ -122,7 +122,8 @@ Elencamos os principais motivos para a adoção do modelo **`qwen2.5:1.5b` via O
     ├── agendamentos.txt          # Arquivo legado/fallback de agendamentos (quando aplicável)
     ├── conversa.txt              # Histórico de atendimentos e respostas registradas
     ├── requirements.txt          # Arquivo das bibliotecas necessárias ao projeto    
-    └── LEIA-ME.md                # Documentação do projeto
+    ├── Fluxo Auto Facil.jpeg     # Fluxo do Agente de Atendimento de IA            
+    └── LEIA-ME.md/README.md      # Documentação do projeto
 ```
 
 Os arquivos de agenda (`agendamentos_*.txt`, `Fornecedores_*.txt`) e o log `conversa.txt` são criados ou atualizados conforme o uso da aplicação. A execução principal ocorre via `auto_facil.py`.
